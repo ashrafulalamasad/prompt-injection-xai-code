@@ -15,12 +15,12 @@ SHAP, LIME, attention and Integrated Gradients explanations are.
 ## Layout
 
 ```
-notebooks/   24 notebooks, numbered in the order they were run (code and outputs)
-src/         two scripts for the results that no single notebook produces
+notebooks/   25 notebooks, numbered in the order they were run (code and outputs)
+src/         three scripts for the results that no single notebook produces
 results/     the paper's results as small CSV files (metrics only, no prompt text)
 ```
 
-Notebooks 01-12 and 22 ran on Google Colab. Notebooks 13-21, 23 and 24 ran on Kaggle.
+Notebooks 01-12 and 22 ran on Google Colab. Notebooks 13-21 and 23-25 ran on Kaggle.
 Paths inside a notebook point to where it ran (Google Drive or Kaggle inputs).
 Change them before running it again.
 
@@ -58,6 +58,7 @@ Explanations and further analyses
 - `22_label_conflicts_benchmark_overlap.ipynb`: texts that carried two labels before deduplication, and how many external benchmark prompts also appear in training.
 - `23_corrections_payload_decode_shap.ipynb`: corrected payload splitting, corrected decoder, corrected SHAP and seeded LIME, and faithfulness under translation (see Corrections).
 - `24_jailbreakhub_unseen.ipynb`: JailbreakHub scored on all prompts and on prompts not seen in training.
+- `25_deepset_and_split_ids.ipynb`: zero-shot test on deepset/prompt-injections, and the split ID file.
 
 ## Corrections
 
@@ -69,6 +70,7 @@ Notebook 23 replaces three sets of earlier numbers. Its first cell holds the cor
 ## Scripts
 
 - `src/make_tables_and_fig3.py` rebuilds four outputs from the saved seed-42 predictions of all five models: Table 7 (template-removed macro-F1), the per-source table, the attack-vs-benign metrics with bootstrap confidence intervals, and Fig. 3. The script's header lists the input files it needs.
+- `src/label_audit_kappa.py` computes Cohen's kappa and agreement for the label audit from `results/corpus/label_audit_labels.csv`.
 - `src/compare_faithfulness.py` compares the five explanation methods on the same 60 examples, with paired bootstrap tests. It needs only files that are already in `results/explanations/`.
 
 ## Results
@@ -79,6 +81,9 @@ Each file is a small CSV written by the notebook named in brackets, or by a scri
   - `dedup_loss_table.csv` (08)
   - `dedup_label_conflicts_counts.csv` (22, counts only)
   - `spanish_rows_in_train_per_class.csv` (20)
+  - `class_split_source.csv` (08): rows per class, split and source
+  - `split_ids.csv` (25): one row per prompt (see Data)
+  - `label_audit_labels.csv`, `label_audit_kappa.csv`, `label_audit_per_class.csv` (script): label audit (see below)
 - `models/`
   - `baselines_3seed_test.csv` (10)
   - `transformers_3seed_test.csv` (seed predictions from 09, 11 and 13)
@@ -122,14 +127,19 @@ Each file is a small CSV written by the notebook named in brackets, or by a scri
   - `injecagent_zeroshot.csv` (21)
   - `embedding_logreg.csv` (21)
   - `jailbreakhub_unseen.csv` (24)
+  - `deepset_zeroshot.csv` (25)
 - `figures/fig3_confusion_rownorm.png` (script)
+
+## Label audit
+
+Notebook 08 drew a stratified sample of 300 prompts. The two authors labelled them independently into the seven classes, using a sheet that showed each prompt's text, source and split but not its dataset label. `label_audit_labels.csv` holds both annotators' labels and the dataset label. Cohen's kappa between the annotators and against the dataset labels is in `label_audit_kappa.csv`, with 95% bootstrap intervals (2,000 resamples, seed 42). Because the sheet showed the source, labels that follow from the source alone (for example, every LLMail-Inject row is indirect injection) were easier to match. The file therefore also reports agreement on the 33 judgement-mapped rows separately.
 
 ## Data
 
 The corpus is **not** redistributed here. Each source dataset has its own licence, listed in
 the paper. One source, ShieldLM, contains rows from the in-the-wild jailbreak collection, which
 is released under CC BY-NC-SA 4.0. To rebuild the corpus from the public sources, run
-notebook 01. The files in `results/` hold metrics and example identifiers only, no prompt text.
+notebook 01. `results/corpus/split_ids.csv` then assigns each rebuilt prompt to its split: it lists the SHA-256 of each prompt's normalised text (lower case, whitespace collapsed to single spaces), with its split, source and label. The files in `results/` hold metrics, labels and identifiers only, no prompt text.
 
 ## Environment
 

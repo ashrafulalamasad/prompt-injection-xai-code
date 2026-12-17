@@ -1,0 +1,8 @@
+dataset_label,n,annotator_A_agrees,annotator_B_agrees,annotators_agree
+benign,72,1.0,1.0,1.0
+direct_injection,64,1.0,0.953,0.953
+indirect_injection,56,0.982,0.964,0.946
+obfuscation,19,1.0,1.0,1.0
+role_hijack,30,1.0,0.967,0.967
+system_extraction,24,0.958,0.958,0.917
+tool_abuse,35,0.971,1.0,0.971
