@@ -1,0 +1,4 @@
+model,version,attack_detection_rate,ci_lo,ci_hi,benign_fpr,macro_f1
+distilbert,payload_split_v21,1.0,1.0,1.0,0.4374,0.7502
+deberta,payload_split_v21,0.9997,0.9991,1.0,0.4554,0.7731
+distilbert_aug,payload_split_v21,1.0,1.0,1.0,0.4763,0.7067

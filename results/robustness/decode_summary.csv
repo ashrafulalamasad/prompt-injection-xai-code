@@ -1,0 +1,3 @@
+model,version,n_decoded,attack_detection_rate,ci_lo,ci_hi,benign_fpr,macro_f1
+distilbert_decode_v21,base64,4510,0.9914,0.9882,0.9942,0.0275,0.8359
+distilbert_decode_v21,hex,4510,0.9914,0.9882,0.9942,0.0275,0.8373

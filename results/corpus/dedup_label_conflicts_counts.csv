@@ -1,0 +1,9 @@
+source,intent,rows
+core,direct_injection,59
+hackaprompt,direct_injection,1
+hackaprompt,indirect_injection,19
+hackaprompt,obfuscation,8
+hackaprompt,role_hijack,7
+hackaprompt,system_extraction,20
+hackaprompt,tool_abuse,5
+synthetic_benign,benign,1

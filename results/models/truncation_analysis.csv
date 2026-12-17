@@ -1,0 +1,9 @@
+subset,n,accuracy,macro_f1
+not_truncated,4056,0.8484,0.8165
+truncated,467,0.955,0.6452
+distilbert_original_not_truncated,4056,0.8422,0.8093
+distilbert_original_truncated,467,0.9422,0.6057
+distilbert_base64_not_truncated,4056,0.1265,0.0499
+distilbert_base64_truncated,467,0.0407,0.039
+distilbert_hex_not_truncated,4056,0.1718,0.0552
+distilbert_hex_truncated,467,0.0493,0.0134

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Explainable ML for Multi-Class Detection of Prompt Injection and Jailbreak Attacks on a Merged Prompt Corpus (code)"
+authors:
+  - family-names: Alam
+    given-names: Ashraful
+    orcid: "https://orcid.org/0009-0009-3165-975X"
+    affiliation: "International Islamic University Chittagong"
+  - family-names: Alam
+    given-names: Md. Forhad
+    orcid: "https://orcid.org/0009-0006-0375-4336"
+    affiliation: "International Islamic University Chittagong"
+license: MIT
+repository-code: "https://github.com/ashrafulalamasad/prompt-injection-xai-code"
+version: "1.0"
+date-released: "2026-12-17"

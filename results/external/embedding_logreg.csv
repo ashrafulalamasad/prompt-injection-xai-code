@@ -1,0 +1,2 @@
+model,n_train,n_test,accuracy,macro_f1
+embedding_logreg,38734,4523,0.8158,0.799

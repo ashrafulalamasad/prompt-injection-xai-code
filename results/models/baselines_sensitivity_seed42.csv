@@ -1,0 +1,7 @@
+model,split,macro_f1,train
+logreg,val,0.8076,sensitivity (no judgement-mapped rows)
+logreg,test,0.8155,sensitivity (no judgement-mapped rows)
+random_forest,val,0.793,sensitivity (no judgement-mapped rows)
+random_forest,test,0.7977,sensitivity (no judgement-mapped rows)
+xgboost_fixed,val,0.7664,sensitivity (no judgement-mapped rows)
+xgboost_fixed,test,0.787,sensitivity (no judgement-mapped rows)

@@ -1,0 +1,10 @@
+model,seed,test_acc,test_macro_f1
+logreg,42,0.8379,0.824
+random_forest,42,0.8373,0.8257
+xgboost_fixed,42,0.828,0.8129
+logreg,43,0.8379,0.824
+random_forest,43,0.8384,0.827
+xgboost_fixed,43,0.8251,0.8105
+logreg,44,0.8379,0.824
+random_forest,44,0.8375,0.8261
+xgboost_fixed,44,0.8278,0.8136

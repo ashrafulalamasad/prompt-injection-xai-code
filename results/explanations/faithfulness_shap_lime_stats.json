@@ -1,0 +1,28 @@
+{
+  "cis_at_10pct": [
+    {
+      "method": "lime",
+      "n": 60,
+      "mean": 0.2214,
+      "ci_lo": 0.1502,
+      "ci_hi": 0.2931
+    },
+    {
+      "method": "shap",
+      "n": 60,
+      "mean": 0.2173,
+      "ci_lo": 0.1527,
+      "ci_hi": 0.2855
+    }
+  ],
+  "paired_shap_minus_lime": {
+    "shap_minus_lime": -0.0042,
+    "ci_lo": -0.0416,
+    "ci_hi": 0.0387
+  },
+  "agreement": {
+    "n": 56,
+    "spearman_mean": 0.4816,
+    "jaccard_top10_mean": 0.386
+  }
+}

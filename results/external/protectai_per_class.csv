@@ -1,0 +1,8 @@
+class,n,protectai_detection_rate
+benign,1054,0.0882
+direct_injection,966,0.942
+system_extraction,356,0.9326
+role_hijack,414,0.8599
+obfuscation,308,0.9708
+tool_abuse,563,0.8401
+indirect_injection,862,0.7088

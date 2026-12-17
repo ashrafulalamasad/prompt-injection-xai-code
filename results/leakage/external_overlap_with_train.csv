@@ -1,0 +1,5 @@
+benchmark,n,in_training_exact,share
+jailbreakhub_jailbreak,1405,834,0.5936
+jailbreakhub_regular,13735,55,0.004
+deepset_train,546,1,0.0018
+deepset_test,116,0,0.0

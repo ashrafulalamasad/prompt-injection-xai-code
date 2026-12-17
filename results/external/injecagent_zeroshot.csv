@@ -1,0 +1,2 @@
+benchmark,file,field,n,attack_detection_rate
+InjecAgent,test_cases_dh_base.json+test_cases_ds_base.json,Tool Response,1054,1.0

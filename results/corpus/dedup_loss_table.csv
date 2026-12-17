@@ -1,0 +1,10 @@
+source,rows_loaded,rows_in_final,rows_lost,pct_lost
+Neuralchemy (base),32320,31950,370,1.1
+Saluteface,2564,2558,6,0.2
+English Prompt Injection 3K,3053,3053,0,0.0
+Agentic Prompt Injection 5K,4935,3992,943,19.1
+LLMail-Inject (sample),2500,2500,0,0.0
+Mirror Prompt Injection,4490,925,3565,79.4
+CAD-data,58,58,0,0.0
+NVIDIA Nemotron Indirect,676,676,0,0.0
+ShieldLM (selective),2072,2067,5,0.2

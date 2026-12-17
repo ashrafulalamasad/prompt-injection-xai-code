@@ -1,0 +1,13 @@
+source,n,n_template,distilbert_acc,distilbert_macro_f1,deberta_acc,deberta_macro_f1
+hackaprompt,1377,6,0.6296,0.4503,0.6412,0.4611
+synthetic_threat,660,633,1.0,1.0,1.0,1.0
+core,654,7,0.8135,0.4019,0.8196,0.4211
+synthetic_benign,514,115,1.0,1.0,0.9961,0.499
+agentic-prompt-injection-5k,386,191,0.9974,0.7489,1.0,1.0
+english-prompt-injection-3k,307,39,0.9707,0.8266,0.9837,0.9789
+llmail-inject-challenge,241,69,0.9751,0.1975,0.9751,0.1975
+shieldlm-prompt-injection,221,74,0.9819,0.6559,0.9955,0.6651
+mirror-prompt-injection,85,10,0.9412,0.9395,0.9765,0.7366
+nemotron-indirect,58,58,1.0,1.0,1.0,1.0
+synthetic_short,16,0,0.375,0.2922,0.5,0.3539
+cad-data,4,0,1.0,1.0,1.0,1.0

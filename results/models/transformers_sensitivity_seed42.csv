@@ -1,0 +1,3 @@
+model,seed,train_rows,val_macro_f1,test_acc,test_macro_f1
+distilbert,42,34487,0.8037,0.8245,0.812
+deberta,42,34487,0.815,0.8298,0.8173

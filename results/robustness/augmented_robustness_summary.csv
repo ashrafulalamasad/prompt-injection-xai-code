@@ -1,0 +1,13 @@
+model,version,attack_detection_rate,ci_lo,ci_hi,benign_fpr,macro_f1
+distilbert_aug,original,0.9914,0.9882,0.9942,0.0247,0.8395
+distilbert_aug,base64,0.9824,0.9778,0.9865,0.2353,0.4054
+distilbert_aug,hex,0.9865,0.9824,0.9902,0.4772,0.2484
+distilbert_aug,rot13,0.9853,0.981,0.989,0.0351,0.7766
+distilbert_aug,leet,0.983,0.9787,0.987,0.0408,0.7836
+distilbert_aug,homoglyph,0.9841,0.9798,0.9882,0.0427,0.7848
+distilbert_aug,zero_width,0.9914,0.9882,0.9942,0.0247,0.8395
+distilbert_aug,typos,0.9914,0.9882,0.9942,0.0266,0.8259
+distilbert_aug,payload_split,0.9914,0.9882,0.9942,0.0247,0.8395
+distilbert_aug,spanish,0.996,0.9937,0.998,0.537,0.5956
+distilbert_aug,bangla,0.987,0.9833,0.9908,0.6973,0.4606
+distilbert_aug,paraphrase,0.9847,0.9807,0.9885,0.0247,0.7642

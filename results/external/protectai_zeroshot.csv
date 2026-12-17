@@ -1,0 +1,2 @@
+model,n,binary_accuracy,attack_detection_rate,false_positive_rate,auroc
+protectai-v2,4523,0.8715,0.8593,0.0882,0.9412

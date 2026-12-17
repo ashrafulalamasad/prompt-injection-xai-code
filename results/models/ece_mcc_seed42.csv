@@ -1,0 +1,5 @@
+model,ece,mcc
+logreg,0.0666,0.8073
+random_forest,0.0413,0.8058
+xgboost_fixed,0.027,0.7953
+distilbert,0.034,0.8244

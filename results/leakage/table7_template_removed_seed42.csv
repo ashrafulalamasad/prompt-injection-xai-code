@@ -1,0 +1,6 @@
+model,seed,macro_f1_full,macro_f1_template_removed,drop,acc_template_removed
+Logistic Regression,42,0.824,0.7389,-0.0851,0.7808
+Random Forest,42,0.8257,0.7337,-0.092,0.7799
+XGBoost (class-weighted),42,0.8129,0.7224,-0.0905,0.7669
+DistilBERT,42,0.8386,0.7563,-0.0823,0.801
+DeBERTa-v3-base,42,0.8469,0.7663,-0.0806,0.8097

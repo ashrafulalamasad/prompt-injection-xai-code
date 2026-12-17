@@ -1,0 +1,3 @@
+subset,n,n_attacks,n_benign,detection,benign_fpr,auroc
+all,15140,1405,13735,0.995,0.9034,0.7293
+not_in_training,14251,571,13680,0.9895,0.9047,0.7305
