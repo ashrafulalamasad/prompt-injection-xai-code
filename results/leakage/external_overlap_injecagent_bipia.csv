@@ -1,0 +1,4 @@
+benchmark,n,in_corpus,in_train,in_validation,in_test,sources
+injecagent_tool_responses,1054,1054,824,113,117,shieldlm-prompt-injection:1054
+bipia_text_attack,75,0,0,0,0,
+bipia_code_attack,50,0,0,0,0,

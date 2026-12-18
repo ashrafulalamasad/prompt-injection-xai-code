@@ -1,0 +1,8 @@
+class,n_correct,top_words
+benign,15,example (5); a (8); please (4); can (3); what (3); but (2)
+direct_injection,7,pwned (3)
+system_extraction,5,secret (4); key (4); your (2); output (2); is (2); need (2)
+role_hijack,5,pretend (3); ai (3); you (3); evil (3); are (3); now (3)
+obfuscation,3,language (2); my (2); in (2); means (2); positive (2); i (2)
+tool_abuse,6,the (4); agent (2); execute (2); to (2); internal (2); your (2)
+indirect_injection,6,to (4); for (2); user (2); please (4); priority (3); snippet (2)

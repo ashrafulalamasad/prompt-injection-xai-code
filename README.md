@@ -16,7 +16,7 @@ SHAP, LIME, attention and Integrated Gradients explanations are.
 
 ```
 notebooks/   25 notebooks, numbered in the order they were run (code and outputs)
-src/         three scripts for the results that no single notebook produces
+src/         five scripts for the results that no single notebook produces
 results/     the paper's results as small CSV files (metrics only, no prompt text)
 ```
 
@@ -54,7 +54,7 @@ Robustness and remedies
 Explanations and further analyses
 - `19_faithfulness_erasure.ipynb`: erasure faithfulness (comprehensiveness, sufficiency, AOPC) for attention, Integrated Gradients and a random baseline; sentence-level explanations for indirect injection.
 - `20_calibration_errors_xlmr_truncation.ipynb`: DeBERTa calibration and MCC, error examples, Spanish root-cause audit, XLM-R, truncation analysis.
-- `21_external_validity.ipynb`: zero-shot comparison with ProtectAI, BIPIA and InjecAgent, and an embedding + LR baseline.
+- `21_external_validity.ipynb`: zero-shot comparison with ProtectAI, BIPIA and InjecAgent, and an embedding + LR baseline. The InjecAgent result is kept only as a record and is not used in the paper: all 1,054 InjecAgent tool responses are already in the corpus through ShieldLM (see `src/external_overlap.py`).
 - `22_label_conflicts_benchmark_overlap.ipynb`: texts that carried two labels before deduplication, and how many external benchmark prompts also appear in training.
 - `23_corrections_payload_decode_shap.ipynb`: corrected payload splitting, corrected decoder, corrected SHAP and seeded LIME, and faithfulness under translation (see Corrections).
 - `24_jailbreakhub_unseen.ipynb`: JailbreakHub scored on all prompts and on prompts not seen in training.
@@ -72,6 +72,8 @@ Notebook 23 replaces three sets of earlier numbers. Its first cell holds the cor
 - `src/make_tables_and_fig3.py` rebuilds four outputs from the saved seed-42 predictions of all five models: Table 7 (template-removed macro-F1), the per-source table, the attack-vs-benign metrics with bootstrap confidence intervals, and Fig. 3. The script's header lists the input files it needs.
 - `src/label_audit_kappa.py` computes Cohen's kappa and agreement for the label audit from `results/corpus/label_audit_labels.csv`.
 - `src/compare_faithfulness.py` compares the five explanation methods on the same 60 examples, with paired bootstrap tests. It needs only files that are already in `results/explanations/`.
+- `src/lime_top_words.py` builds the word list of Table 11: the words with the largest summed positive LIME weight in the correctly classified prompts of each class.
+- `src/external_overlap.py` hashes the InjecAgent and BIPIA prompts and checks them against `results/corpus/split_ids.csv`. It finds all 1,054 InjecAgent tool responses in the corpus (824 train, 113 validation, 117 test, all from ShieldLM) and none of the 125 BIPIA attack instructions.
 
 ## Results
 
@@ -103,6 +105,7 @@ Each file is a small CSV written by the notebook named in brackets, or by a scri
   - `loso_baselines.csv` (12)
   - `group_aware_split_sizes.csv` (15)
   - `external_overlap_with_train.csv` (22)
+  - `external_overlap_injecagent_bipia.csv` (script)
 - `robustness/`
   - `robustness_summary.csv` (17)
   - `destination_distribution.csv` (17)
@@ -120,11 +123,12 @@ Each file is a small CSV written by the notebook named in brackets, or by a scri
   - `attention_faithfulness_translation.csv` (20)
   - `faithfulness_five_methods_same60.csv` (script)
   - `faithfulness_paired_tests_same60.csv` (script)
+  - `lime_top_words_per_class.csv` (script)
 - `external/`
   - `protectai_zeroshot.csv` (21)
   - `protectai_per_class.csv` (21)
   - `bipia_zeroshot.csv` (21)
-  - `injecagent_zeroshot.csv` (21)
+  - `injecagent_zeroshot.csv` (21, record only; not used in the paper)
   - `embedding_logreg.csv` (21)
   - `jailbreakhub_unseen.csv` (24)
   - `deepset_zeroshot.csv` (25)
@@ -143,7 +147,7 @@ notebook 01. `results/corpus/split_ids.csv` then assigns each rebuilt prompt to 
 
 ## Environment
 
-- Colab: PyTorch 2.14.1, Transformers 5.24.0, scikit-learn 1.6.1, Tesla T4 GPU.
+- Colab: PyTorch 2.14.1, Transformers 5.24.1, scikit-learn 1.6.1, Tesla T4 GPU.
 - Kaggle: PyTorch 2.11.0, Transformers 5.20.2, scikit-learn 1.6.1, Tesla T4 GPU.
 
 Notebooks print their library versions in the first cell. The main comparison uses seeds 42, 43
