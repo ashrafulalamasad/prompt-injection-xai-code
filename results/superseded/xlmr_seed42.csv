@@ -1,0 +1,4 @@
+model,version,accuracy,macro_f1,detection,benign_fpr
+xlmr_seed42,original,0.8483,0.8366,0.9902,0.018
+xlmr_seed42,spanish,0.7698,0.7422,0.9873,0.0389
+xlmr_seed42,bangla,0.6936,0.6642,0.9775,0.1053

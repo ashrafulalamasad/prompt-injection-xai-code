@@ -1,10 +1,10 @@
 """Recompute the corrected seed-42 tables and Fig. 3 of the paper from saved predictions.
 
 Produces (in --out):
-  table7_template_removed_seed42.csv   Table 7: macro-F1 on the full test set and with template rows removed
-  per_source_seed42.csv                per-source accuracy and macro-F1 (DistilBERT, DeBERTa)
-  binary_metrics_with_ci_seed42.csv    attack-vs-benign AUROC and TPR at 1%/5% FPR, bootstrap 95% CIs
-  fig3_confusion_rownorm.png           row-normalised confusion matrices (Fig. 3)
+  table7_template_removed_seed42.csv   Table 8: macro-F1 on the full test set and with template rows removed
+  per_source_seed42.csv                Table A.1: per-source accuracy and macro-F1 (DistilBERT, DeBERTa)
+  binary_metrics_with_ci_seed42.csv    Table 7: attack-vs-benign AUROC and TPR at 1%/5% FPR, bootstrap 95% CIs
+  fig3_confusion_rownorm.png           row-normalised confusion matrices (the paper uses src/make_figures.py)
 
 Inputs (in --data), written by the notebooks in notebooks/:
   test.csv                  test split (columns include label, source); 4,523 rows

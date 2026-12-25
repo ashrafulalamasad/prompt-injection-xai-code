@@ -1,0 +1,4 @@
+split,rows,had_example,had_pwned,blank,duplicate_within,also_in_train,kept,left_pwn_forms,left_example_tag,left_pwned,kept_benign,kept_direct_injection,kept_system_extraction,kept_role_hijack,kept_obfuscation,kept_tool_abuse,kept_indirect_injection
+train,38734,4071,6457,71,4055,0,34608,280,0,0,5276,8197,3097,3986,2434,4498,7120
+validation,4522,496,799,4,358,519,3999,41,0,0,537,964,356,415,306,561,860
+test,4523,481,823,7,342,507,4009,25,0,0,554,958,355,414,305,563,860

@@ -1,0 +1,4 @@
+part,rows_all,saluteface,rows_used,used_rows_with_template_in_train,used_benign,used_direct_injection,used_system_extraction,used_role_hijack,used_obfuscation,used_tool_abuse,used_indirect_injection
+group_train,36568,1931,36568,0,9039,8160,3067,2580,2761,3557,7404
+group_validation,5554,355,5199,440,1094,981,335,1749,153,269,618
+group_test,5657,272,5385,458,1074,917,354,304,171,1798,767

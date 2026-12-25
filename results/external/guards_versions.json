@@ -1,0 +1,15 @@
+{
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "gpu": "Tesla T4",
+ "models": {
+  "meta-llama/Llama-Prompt-Guard-2-86M": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+  "Qwen/Qwen3Guard-Gen-4B": "6ec42827da0c1ff11e7a49dc269d2e810d27e108",
+  "ProtectAI/deberta-v3-base-prompt-injection-v2": "90c9989b1a342275dd0d1a95aad283c04e075671"
+ },
+ "external": [
+  "deepset",
+  "jailbreakhub"
+ ],
+ "status": "OK"
+}

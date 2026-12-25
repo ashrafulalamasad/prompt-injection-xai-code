@@ -1,4 +1,6 @@
-"""Per-class words with the largest summed positive LIME weight (Table 11 of the paper).
+"""Per-class words with the largest summed positive LIME weight, for the first 60-prompt sample.
+
+Table 13 of the paper uses results/explanations/lime_top_words_n300.csv, which notebook 28 writes for all 300 prompts.
 
 Input: the LIME rankings JSON written by notebook 23 for the 60-prompt subset
 (dict: sample_id -> {"true", "pred", "words", "lime", ...}).

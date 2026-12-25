@@ -1,0 +1,7 @@
+test_set,a,b,families,prompts,difference,ci_lo,ci_hi
+group,DeBERTa,DistilBERT,3016,5385,0.0971,0.0083,0.1274
+group,DeBERTa,Logistic regression,3016,5385,0.1324,0.0227,0.1771
+group,DistilBERT,Logistic regression,3016,5385,0.0353,0.008,0.0556
+group_no_big_family,DeBERTa,DistilBERT,3015,3888,0.0146,0.0065,0.0229
+group_no_big_family,DeBERTa,Logistic regression,3015,3888,0.0355,0.0202,0.0521
+group_no_big_family,DistilBERT,Logistic regression,3015,3888,0.0209,0.0048,0.038
